@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Ahmet Aydın 👋
 
-<!--
-**AydinAhmet7/AydinAhmet7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineering Student
 
-Here are some ideas to get you started:
+## 👨‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Software Engineering student at Burdur Mehmet Akif Ersoy University.
+- 🌱 Currently learning Java and software development.
+- 💻 Interested in algorithms and problem solving.
+- 🚀 Working towards becoming a professional software engineer.
+
+## 🛠️ Technologies & Tools
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![NetBeans](https://img.shields.io/badge/NetBeans-1B6AC6?style=for-the-badge&logo=apachenetbeanside&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+## 🎯 My Goals
+
+- Improve my programming skills.
+- Learn Python and C++.
+- Build real-world software projects.
+- Contribute to open-source projects.
